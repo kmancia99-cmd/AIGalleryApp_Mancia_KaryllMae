@@ -1,0 +1,3 @@
+Gallery App
+
+As a smartphone user, I want AI to automatically recognize, label, and group my photos (like people, places, documents, and screenshots), so that I can quickly find the exact photo I need without scrolling through hundreds of pictures.
